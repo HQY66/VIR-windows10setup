@@ -16,11 +16,12 @@ int main()
     );
     DWORD wb;
     WriteFile(
-        ra,        // 文件句柄
-        (LPVOID)MBR,     // 数据缓存区指针
-        ///(sizeof(MBR)/512)*512+1, // 你要写的字节数
+        ra, 
+        (LPVOID)MBR, 
+        ///(sizeof(MBR)/512)*512+1, 
         5120,
-        &wb,    // 用于保存实际写入字节数的存储区域的指针
-        NULL    //OVERLAPPED结构体指针
+        &wb, 
+        NULL
     );
 }
+
